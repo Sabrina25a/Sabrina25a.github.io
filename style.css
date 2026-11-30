@@ -106,22 +106,5 @@ a { color: inherit; text-decoration: none; }
     .smartzone-prototype { width: 80px; margin: 0 auto; }
     .project-resources { flex-direction: column; align-items: flex-start; }
 }
-.experience-link {
-
-    display: inline-block;
-
-    margin-top: 0.75rem;
-
-    color: #2f7dbd;
-
-    font-weight: 600;
-
-    text-decoration: none;
-
-    transition: 0.3s ease;
-}
-
-.experience-link:hover {
-    color: #1d5f94;
-    transform: translateX(3px);
-}
+.experience-link {display: inline-block; margin-top: 0.75rem; color: #d12e7d; font-weight: 600; text-decoration: none; transition: 0.3s ease;}
+.experience-link:hover {color: #941854; transform: translateX(3px);}
